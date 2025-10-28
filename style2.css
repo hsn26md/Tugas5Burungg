@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', 'Montserrat', sans-serif;
+    line-height: 1.4rem;
+    color: #333;
+}
+
+.section {
+    background-image: url('images/Mitosperkutut.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    position: relative;
+    padding: 25vh 60px 0 60px;
+    color: white;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}   
+
+nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 5px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 900;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #F5F5DC;
+    transform: scale(1.2);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+.header {
+    max-width: 400px;
+    text-align: left;
+    line-height: 20px;
+}
+
+.header h1 {
+    font-size: 3rem;
+    line-height: 40px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.header p {
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+.content {
+    margin: 55px ;
+    text-align: justify;
+    font-size: 18px;
+}
+
+.isi p:first-of-type::first-letter {
+    font-weight: 700;
+    font-size: 3rem;
+    line-height: 1;
+}
+
+.isi {
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-weight: 600;
+    font-size: 1.4rem;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+ol {
+    margin-left: 30px;
+    margin-bottom: 30px;
+}
+
+ol li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
+ul {
+    margin-left: 30px;
+    margin-bottom: 30px;
+}
+
+ul li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
+.koleksi {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+    margin-left: 90px;
+    margin-right: 90px;
+    margin-bottom: 50px;
+}
+
+.koleksi img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+/* --- Bagian Promo --- */
+.promo {
+    background-color: #F0F8EC;
+    border: 2px solid #1b1c1a; 
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    margin: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.promo h3 {
+    color: #444;
+    font-weight: 400;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+
+.promo strong {
+    /* Warna kuning/emas untuk harga spesial */
+    color: #D9534F; /* Atau warna merah diskon */
+    font-size: 2rem;
+    font-weight: 700;
+    display: inline-block; /* Agar bisa diberi margin */
+    margin: 5px 0;
+}
+
+.eCommerce {
+    margin-top: 20px;
+    display: block;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all 0.5s ease;
+}
+
+.eCommerce a {
+    display: inline-block;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    margin-left: 10px;
+    margin-right: 10px;
+    color: #333;
+    cursor: pointer;
+}
+
+.eCommerce a:hover {
+    color: #D9534F;
+    transform: scale(1.1);
+}
